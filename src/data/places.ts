@@ -614,7 +614,7 @@ export const places: Place[] = [
     price: '招牌炸豬排 €21.90；每人約 €30–40',
     hours: '每日 11:00–22:30',
     duration: '約 1–1.5 小時',
-    tip: '一定要訂位。一份很大，兩人分一份再點沙拉剛好。',
+    tip: '已訂 Day 6 晚餐。一份很大，兩人分一份再點沙拉剛好。',
     mapsQuery: 'Figlmüller Wollzeile Vienna',
   },
   {
@@ -673,7 +673,7 @@ export const places: Place[] = [
     price: 'Palace Ticket 成人 €42；茜茜套票 Sisi Pass €60（含 Palace Ticket、霍夫堡茜茜博物館、家具博物館）',
     hours: '每日 8:30–17:00（最後入場 16:15）；花園 6:30–17:30',
     duration: 'Palace Ticket 約 1 小時',
-    tip: '16:15 最後入場。門票含語音導覽，可以選中文。買 Sisi Pass 時就要選美泉宮的入場時段，另外兩館一年內去一次就好、不用預約。',
+    tip: '16:15 最後入場。門票含語音導覽，可以選中文。只逛美泉宮買 Palace Ticket 並先選入場時段即可；若還要霍夫堡茜茜博物館再改買 Sisi Pass（€60）。',
     mapsQuery: 'Schönbrunn Palace',
   },
   {
@@ -712,7 +712,7 @@ export const places: Place[] = [
     price: '上宮成人 €23（依日期浮動）',
     hours: '每日 9:00–18:00',
     duration: '上宮約 1.5 小時',
-    tip: '看《吻》買上宮票就好，建議線上預約時段。',
+    tip: '看《吻》買上宮票就好，建議線上預約時段（行程 Day 7 約 12:30）。',
     mapsQuery: 'Belvedere Palace Vienna',
   },
   {
@@ -826,6 +826,20 @@ export const places: Place[] = [
     duration: '約 1 小時',
     tip: '熱門時段建議訂位。',
     mapsQuery: 'NENI am Naschmarkt',
+  },
+  {
+    id: 'parndorf-outlet',
+    name: 'Parndorf Designer Outlet',
+    nameEn: 'McArthurGlen Designer Outlet Parndorf',
+    city: 'vienna',
+    category: 'shop',
+    intro:
+      '維也納東南約 40 分鐘的大型設計師 Outlet，Gucci、Prada、Nike、Adidas 等品牌折扣店集中，適合專程半天採買與退稅。',
+    price: '維也納歌劇院接駁來回約 €25／人',
+    hours: '週一至三、六約 10:00–18:00；週四、五約 10:00–21:00（季節可能調整）',
+    duration: '約 3.5–5 小時（含交通）',
+    tip: '建議搭官方接駁（歌劇院對面 Opernring 3–5）；行程訂去程 10:30、回程 16:00。退稅規則依店家，結帳時問清楚。袋子多別改轉火車。',
+    mapsQuery: 'McArthurGlen Designer Outlet Parndorf',
   },
   {
     id: 'graben',
@@ -1131,7 +1145,7 @@ export const places: Place[] = [
     price: '4 道套餐 1,995 CZK；每人約 2,000–3,500 CZK',
     hours: '平日 11:30–15:00、17:00–22:00',
     duration: '約 2 小時',
-    tip: '訂位時指定窗邊座位；4 道套餐要在 21:30 前點。',
+    tip: '已訂；窗邊座位看查理大橋夜景。4 道套餐要在 21:30 前點。',
     mapsQuery: 'Mlýnec Restaurant Prague',
   },
   {

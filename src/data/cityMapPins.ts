@@ -95,6 +95,7 @@ export const placeMapPins: Partial<Record<string, MapPin>> = {
   'the-kiss': { lat: 48.1916, lng: 16.3807 },
   plachutta: { lat: 48.2014, lng: 16.3732 },
   'plachutta-hietzing': { lat: 48.1876, lng: 16.3027 },
+  'parndorf-outlet': { lat: 48.0167, lng: 16.8664 },
   'schwarzer-kameel': { lat: 48.2059, lng: 16.3686 },
   'wien-hbf': { lat: 48.185, lng: 16.3769 },
 

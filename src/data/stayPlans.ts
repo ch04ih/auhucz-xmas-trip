@@ -335,14 +335,26 @@ const tickets345 = ticketBundle({
   pragueCastle: 11,
 })
 
-const tickets444 = ticketBundle({
-  belvedere: 9,
+const tickets444Base = ticketBundle({
+  belvedere: 7,
   opera: 9,
   schonbrunn: 7,
   pragueCastle: 12,
   operaBooked: true,
-  sisiPass: true,
+  sisiPass: false,
 })
+
+/** Day 7 確定進美泉宮：Palace Ticket 列為建議必買（未再排霍夫堡，不必 Sisi Pass） */
+const tickets444 = (() => {
+  const palace = tickets444Base.optionalTicketItems.find((line) => line.placeId === 'schonbrunn')
+  if (!palace) return tickets444Base
+  return {
+    ticketItems: [...tickets444Base.ticketItems, palace],
+    optionalTicketItems: tickets444Base.optionalTicketItems.filter(
+      (line) => line.placeId !== 'schonbrunn',
+    ),
+  }
+})()
 
 export const stayPlans: StayPlan[] = [
   {
