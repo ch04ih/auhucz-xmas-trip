@@ -360,10 +360,10 @@ export const days444: DayPlan[] = [
       },
       {
         time: '16:20 – 19:20',
-        title: '自由逛：Demel、無限光環、市政廳聖誕市集',
+        title: '自由逛：霍夫堡外觀、Demel、無限光環、市政廳市集',
         transit: '步行，順序隨意',
-        note: '順路走法：聖史蒂芬廣場小市集 → 格拉本大街 → 科爾市場 Demel 吃皇帝煎餅（點一份外帶邊走邊吃）→ Freyung 聖誕市集 → 沃蒂夫教堂看無限光環 → 市政廳聖誕市集。市集熱紅酒小酌就好，留胃給晚餐；紀念品可以在格拉本和科爾市場順便買',
-        placeIds: ['demel', 'votivkirche', 'rathaus-market', 'graben', 'kohlmarkt', 'rathaus'],
+        note: '順路走法：聖史蒂芬廣場小市集 → 格拉本大街 → 科爾市場 Demel（點一份皇帝煎餅外帶邊走邊吃）→ 霍夫堡米夏埃爾廣場綠圓頂大門與中庭外觀（約 15–20 分，免費）→ Freyung 聖誕市集 → 沃蒂夫教堂看無限光環 → 市政廳聖誕市集。市集熱紅酒小酌就好，留胃給晚餐；紀念品可以在格拉本和科爾市場順便買',
+        placeIds: ['demel', 'hofburg', 'votivkirche', 'rathaus-market', 'graben', 'kohlmarkt', 'rathaus'],
       },
       {
         time: '19:30 – 21:00',
@@ -384,7 +384,7 @@ export const days444: DayPlan[] = [
         placeIds: ['figlmuller'],
       },
     },
-    transport: 'ÖBB 特快火車頭等艙；地鐵 U3 到聖史蒂芬，之後步行到市政廳，晚餐搭 Bolt。',
+    transport: 'ÖBB 特快火車頭等艙；地鐵 U3 到聖史蒂芬，之後步行經霍夫堡外觀到市政廳，晚餐搭 Bolt。',
     lodging: 'Jaz in the City Vienna（1/4 晚）',
     lodgingPlaceId: 'jaz-vienna',
   },
