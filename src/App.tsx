@@ -116,7 +116,6 @@ function AppShell() {
             cityId={(route.cityId ?? 'budapest') as GuideCityId}
             initialSection={route.guideSection}
             onSelectCity={(cityId) => go({ tab: 'city', cityId })}
-            onBack={() => go({ tab: 'home' })}
             onOpenPlace={openPlace}
           />
         </div>

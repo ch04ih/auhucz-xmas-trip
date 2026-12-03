@@ -84,6 +84,7 @@ export const placeMapPins: Partial<Record<string, MapPin>> = {
   staatsoper: { lat: 48.2028, lng: 16.3691 },
   musikverein: { lat: 48.2008, lng: 16.3728 },
   naschmarkt: { lat: 48.1988, lng: 16.363 },
+  mariahilfer: { lat: 48.1982, lng: 16.3485 },
   neni: { lat: 48.1985, lng: 16.3635 },
   schonbrunn: { lat: 48.1858, lng: 16.3127 },
   'schonbrunn-market': { lat: 48.1855, lng: 16.312 },

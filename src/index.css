@@ -221,7 +221,7 @@ h3 {
 .day-cover {
   display: block;
   width: 100%;
-  height: 188px;
+  height: 236px;
   margin-top: 14px;
   padding: 0;
   border: 2px solid rgba(124, 47, 56, 0.55);
@@ -240,6 +240,10 @@ h3 {
   border-color: color-mix(in srgb, var(--accent) 28%, var(--line));
 }
 
+.day-cover.day-cover-natural {
+  height: auto;
+}
+
 .day-cover img {
   display: block;
   width: 100%;
@@ -247,6 +251,11 @@ h3 {
   object-fit: cover;
   opacity: 0;
   transition: opacity 0.22s ease;
+}
+
+.day-cover.day-cover-natural img {
+  height: auto;
+  object-fit: contain;
 }
 
 .day-cover img.img-ready,
@@ -3441,14 +3450,6 @@ h3 {
   font-size: 11px;
 }
 
-.guide-back {
-  margin-bottom: 0;
-}
-
-.guide-page-head {
-  margin-bottom: 10px;
-}
-
 .guide-city-panel {
   margin: 0 0 10px;
   padding: 14px 16px;
@@ -3559,8 +3560,8 @@ h3 {
 .home-city-panel-photo {
   display: block;
   width: 100%;
-  height: auto;
-  object-fit: contain;
+  height: 200px;
+  object-fit: cover;
   object-position: center;
   background: #f4efe6;
 }

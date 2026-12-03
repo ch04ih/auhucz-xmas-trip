@@ -815,6 +815,19 @@ export const places: Place[] = [
     mapsQuery: 'Naschmarkt Vienna',
   },
   {
+    id: 'mariahilfer',
+    name: '瑪麗亞希爾夫大街',
+    nameEn: 'Mariahilfer Straße',
+    city: 'vienna',
+    category: 'shop',
+    intro:
+      '維也納最大的購物街，從西站一路到博物館區附近；Zara、H&M、Mango、COS 和 Peek & Cloppenburg 百貨都在這，聖誕期間街上會掛燈飾。',
+    hours: '多數店鋪約 10:00–19:00／20:00（週日多數休息）',
+    duration: '約 1–2 小時',
+    tip: 'Jaz in the City 就在街上，退房逛街最順；週末人多。',
+    mapsQuery: 'Mariahilfer Straße Vienna',
+  },
+  {
     id: 'neni',
     name: 'NENI am Naschmarkt',
     nameEn: 'NENI am Naschmarkt',

@@ -293,14 +293,19 @@ export function ItineraryView({ dayNumber, onSelectDay, onOpenPlace }: Props) {
               ) : (
                 <button
                   type="button"
-                  className="day-cover"
+                  className={day.day === 1 ? 'day-cover day-cover-natural' : 'day-cover'}
                   onClick={() => onOpenPlace(cover.id)}
                 >
                   <FadeImage
                     key={cover.id}
                     src={placeImage(cover)}
                     alt={cover.name}
-                    style={cover.imagePosition ? { objectPosition: cover.imagePosition } : undefined}
+                    style={{
+                      ...(cover.imagePosition ? { objectPosition: cover.imagePosition } : {}),
+                      ...(day.day === 9
+                        ? { objectPosition: 'center 68%', transform: 'scale(1.12)' }
+                        : {}),
+                    }}
                   />
                   <span>{cover.name}</span>
                 </button>

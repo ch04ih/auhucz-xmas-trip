@@ -18,7 +18,6 @@ interface Props {
   cityId: GuideCityId
   initialSection?: GuideSectionId
   onSelectCity: (id: GuideCityId) => void
-  onBack: () => void
   onOpenPlace: (id: string) => void
 }
 
@@ -99,7 +98,6 @@ export function CityGuideView({
   cityId,
   initialSection = 'eat',
   onSelectCity,
-  onBack,
   onOpenPlace,
 }: Props) {
   const { plan } = useStayPlan()
@@ -137,12 +135,6 @@ export function CityGuideView({
 
   return (
     <div className="page city-guide-page">
-      <header className="page-head guide-page-head">
-        <button type="button" className="text-btn guide-back" onClick={onBack}>
-          ← 總覽
-        </button>
-      </header>
-
       <div className="chips guide-city-chips" role="tablist" aria-label="選擇城市">
         {cityGuides.map((c) => (
           <button
@@ -167,7 +159,7 @@ export function CityGuideView({
         ) : null}
         <FadeImage
           className="guide-city-map"
-          src={placeImage(guide.coverImageId)}
+          src={placeImage(guide.mapImageId)}
           alt={`${guide.name}景點相對位置圖`}
           loading="lazy"
         />

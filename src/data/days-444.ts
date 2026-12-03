@@ -9,7 +9,7 @@ export const days444: DayPlan[] = [
     title: '出發日🎉',
     cityLabel: '台北 ➜ 維也納',
     cityIds: ['taipei', 'inflight'],
-    coverPlaceId: 'ci63',
+    coverPlaceId: 'rathaus-market',
     schedule: [
       {
         time: '20:30',
@@ -486,7 +486,7 @@ export const days444: DayPlan[] = [
     day: 9,
     date: '12/18',
     weekday: '五',
-    title: 'Parndorf Outlet＆歌劇院🎶',
+    title: 'Parndorf Outlet＆歌劇🎶',
     cityLabel: '維也納',
     cityIds: ['vienna'],
     coverPlaceId: 'staatsoper',
@@ -549,7 +549,7 @@ export const days444: DayPlan[] = [
     weekday: '六',
     title: '前往布拉格🚂',
     cityLabel: '維也納 ➜ 布拉格',
-    coverPlaceId: 'obb',
+    coverPlaceId: 'mariahilfer',
     cityIds: ['vienna', 'prague'],
     schedule: [
       {
@@ -563,6 +563,7 @@ export const days444: DayPlan[] = [
         title: '瑪麗亞希爾夫大街：午餐＋逛街',
         transit: '飯店步行 · 約 5 分',
         note: '維也納最大的購物街，Zara、H&M、Mango、COS 和 Peek & Cloppenburg 百貨都在這；週六人比較多',
+        placeIds: ['mariahilfer'],
       },
       {
         time: '14:00 – 14:50',
